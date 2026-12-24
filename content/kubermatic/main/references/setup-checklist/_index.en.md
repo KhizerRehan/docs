@@ -334,15 +334,9 @@ To provide a “cloud native” experience to the end user of KKP, we recommend 
 
 ##### Option I - Workers only in vSphere Datacenter(s)
 
-<<<<<<< HEAD
-- Worker Node IP Range needs to reach seed cluster user control plan endpoints, see [Expose Strategy]({{< ref "../../tutorials-howtos/networking/expose-strategies/" >}})
+- Worker Node IP Range needs to reach seed cluster user control plane endpoints, see [Expose Strategy]({{< ref "../../tutorials-howtos/networking/expose-strategies/" >}})
 
-- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy]({{< ref "../../architecture/concept/kkp-concepts/networking#kubernetes-konnectivity-proxy" >}}) between the worker and control plan, so no way back connection needs to be opened
-=======
-- Worker Node IP Range needs to reach seed cluster user control plane endpoints, see [Expose Strategy](https://docs.kubermatic.com/kubermatic/main/tutorials-howtos/networking/expose-strategies/)
-
-- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy](https://docs.kubermatic.com/kubermatic/main/architecture/concept/kkp-concepts/networking/#kubernetes-konnectivity-proxy) between the worker and control plane, so no way back connection needs to be opened
->>>>>>> ccab9eec (KKP docs: fix typos and wording in main, v2.31, v2.30 and v2.29)
+- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy]({{< ref "../../architecture/concept/kkp-concepts/networking#kubernetes-konnectivity-proxy" >}}) between the worker and control plane, so no way back connection needs to be opened
 
 - Existing seed cluster(s) need to reach their attached vSphere API endpoints for the machine provisioning, see [Seed - Datacenter vSphere Spec]({{< ref "../crds#datacenterspecvsphere" >}})
 
@@ -433,15 +427,9 @@ Additional information about the usage of Open Stack within in Kubernetes you co
 
 ##### Option I - Workers only in OpenStack Datacenter(s)
 
-<<<<<<< HEAD
-- Worker Node IP Range needs to reach seed cluster user control plan endpoints, see [Expose Strategy]({{< ref "../../tutorials-howtos/networking/expose-strategies/" >}})
+- Worker Node IP Range needs to reach seed cluster user control plane endpoints, see [Expose Strategy]({{< ref "../../tutorials-howtos/networking/expose-strategies/" >}})
 
-- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy]({{< ref "../../architecture/concept/kkp-concepts/networking#kubernetes-konnectivity-proxy" >}}) between the worker and control plan, so no way back connection needs to be opened
-=======
-- Worker Node IP Range needs to reach seed cluster user control plane endpoints, see [Expose Strategy](https://docs.kubermatic.com/kubermatic/main/tutorials-howtos/networking/expose-strategies/)
-
-- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy](https://docs.kubermatic.com/kubermatic/main/architecture/concept/kkp-concepts/networking/#kubernetes-konnectivity-proxy) between the worker and control plane, so no way back connection needs to be opened
->>>>>>> ccab9eec (KKP docs: fix typos and wording in main, v2.31, v2.30 and v2.29)
+- KKP will create then a secure GRPC tunnel via [Kubernetes Konnectivity proxy]({{< ref "../../architecture/concept/kkp-concepts/networking#kubernetes-konnectivity-proxy" >}}) between the worker and control plane, so no way back connection needs to be opened
 
 - Existing seed cluster(s) need to reach their attached OpenStack API endpoints for the machine provisioning, see [Seed - Datacenter OpenStack Spec]({{< ref "../crds#datacenterspecopenstack" >}})
 
